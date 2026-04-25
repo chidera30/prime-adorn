@@ -1,0 +1,103 @@
+body{
+  background-color: rgb(27, 5, 27);
+  color: white;
+  margin: 0;
+}
+nav{
+  background: linear-gradient(to right, rgb(49, 3, 63), rgb(94, 2, 97), rgb(165, 2, 165));
+  position: sticky;
+  z-index: 999;
+  top: 0;
+  box-sizing: 0 10px 20px rgba(0, 0, 0, 0.5);
+  padding: 10px;
+  display: grid;
+  grid-template-columns: 1fr 70px;
+  gap: 20px;
+  align-items: center;
+
+}
+nav p{
+  font-family: sans-serif;
+}
+nav div a{
+  text-decoration: none;
+  font-family: sans-serif;
+  border: solid white 2px;
+  color: white;
+  font-weight: bold;
+  padding:8px;
+  border-radius: 20px;
+  transition: o.5s;
+}
+nav div a:hover{
+  background-color: rgb(34, 2, 65);
+}
+.produces{
+  padding: 20px;
+  gap: 10px;
+}
+.cart{
+  background-color: white;
+  border-radius: 6px;
+  width: 100px;
+}
+
+.produces img{
+  width: 100%;
+  height: 170px;
+  border-radius: 6px;
+}
+.produce-texts{
+  padding: 10px;
+}
+.produce-texts .text{
+  color: black;
+  font-family: sans-serif, Roboto;
+  font-size: 12px;
+  margin: 0;
+}
+.produce-texts .amet {
+  color: black;
+  margin: 0;
+  padding-bottom: 6px;
+  padding-top: 8px;
+  gap: 1px;
+  font-size: 15px;
+  font-family: sans-serif, Roboto;
+  display: grid;
+  grid-template-columns: auto;
+}
+.old-price{
+  text-decoration: line-through;
+  color: #888;
+}
+.order-btn{
+  width: 100%;
+  padding: 10px;
+  background-color: green;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.order-btn:hover{
+  background-color: darkgreen;
+}
+
+.producess {
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+  padding: 0 15px 15px 15px;
+}
+.producess::-webkit-scrollbar { 
+  display: none; 
+}
+
+.producess .cart {
+  flex: 0 0 210px;
+  flex-shrink: 0;
+  width: 210px;
+}
+
+

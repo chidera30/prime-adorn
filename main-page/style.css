@@ -1,0 +1,156 @@
+body{
+  background-color: rgb(27, 5, 27);
+  color: white;
+  margin: 0;
+}
+p,
+h1,
+h4{
+  font-family: sans-serif, Roboto;
+}
+.about-us{
+  background: linear-gradient(to right, rgb(49, 3, 63), rgb(105, 2, 109), rgb(145, 1, 145));
+  position: sticky;
+  z-index: 999;
+  box-sizing: 0 10px 20px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+  padding-bottom: 20px;
+  top: 0;
+}
+.about-us div{
+  padding-left: 25px;
+  padding-right: 25px;
+  padding-top: 9px;
+}
+.about-us img{
+  border-radius: 100px;
+  border: white solid 4px;
+  position: fixed;
+  right: 0;
+  margin-right: 20px;
+}
+.about-us div p{
+  color: rgb(167, 167, 167);
+  padding-bottom: -10px;
+}
+.about-us div h1{
+  color: white;
+  padding-top: 10px;
+  font-size: 15px;
+  font-weight: bolder;
+}
+.produces{
+  padding: 20px;
+  gap: 10px;
+}
+.cart{
+  background-color: white;
+  border-radius: 6px;
+  width: 100px;
+}
+
+.produces img{
+  width: 100%;
+  height: 170px;
+  border-radius: 6px;
+}
+.produce-texts{
+  padding: 10px;
+}
+.produce-texts .text{
+  color: black;
+  font-family: sans-serif, Roboto;
+  font-size: 12px;
+  margin: 0;
+}
+.produce-texts .amet {
+  color: black;
+  margin: 0;
+  padding: 5px;
+  gap: 15px;
+  font-size: 15px;
+  font-family: sans-serif, Roboto;
+}
+.old-price{
+  text-decoration: line-through;
+  color: #888;
+}
+.order-btn{
+  width: 100%;
+  padding: 10px;
+  background-color: green;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.order-btn:hover{
+  background-color: darkgreen;
+}
+
+.producess {
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+  padding: 0 15px 15px 15px;
+}
+.producess::-webkit-scrollbar { 
+  display: none; 
+}
+
+.producess .cart {
+  flex: 0 0 210px;
+  flex-shrink: 0;
+  width: 210px;
+}
+.button{
+  font-family: sans-serif, Roboto;
+  font-size: 15px;
+  text-decoration: none;
+  color: white;
+  border: 2px solid white;
+  padding: 8px;
+  padding-left: 12px;
+  padding-right: 12px;
+  border-radius: 25px;
+  text-align: center;
+}
+.more-button :hover{
+  background-color: rgb(34, 2, 65);
+  cursor: pointer;
+}
+
+.more-button{
+  padding-top: 15px;
+  text-align: end;
+  padding-bottom: 15px;
+}
+
+.footer-container {
+  background-color: #1a1a1a;
+  padding: 20px;
+  text-align: center;
+}
+.footer-container h3 {
+  color: #f7b733;
+  font-size: 18px;
+  font-family: sans-serif, Roboto;
+  margin: 0;
+
+}
+.footer-container p {
+  color: #ccc;
+  font-size: 14px;
+  font-family: sans-serif, Roboto;
+  margin-bottom: 20px;
+}
+.social-icons {
+  display: flex;
+  justify-content: center; 
+  gap: 20px; 
+}
+.social-icons .icon-link img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain; 
+}
